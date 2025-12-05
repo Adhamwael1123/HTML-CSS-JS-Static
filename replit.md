@@ -19,13 +19,12 @@ A luxury-themed About Us page for Limo Royal Class, a premium car rental and cha
 
 ## Page Sections
 1. **Hero Section** - Title with tagline and luxury vehicle image
-2. **About Intro** - Company introduction with CTA button
-3. **Experience Gallery** - Dual image showcase of vehicles
-4. **Why Choose Us** - Three feature cards with icons
-5. **Stats Section** - Company statistics (15+ years, 50K+ clients, etc.)
-6. **CTA Section** - Full-width call-to-action with background image
-7. **Values Section** - Four core values with numbered layout
-8. **Final CTA** - Contact section with call and quote buttons
+2. **Our Story** - Company story with feature highlights (Licensed & Insured, Professional Chauffeurs, Nationwide Coverage, Real-Time Tracking) and dual CTAs
+3. **Why Choose Us** - Three feature cards with icons (Always On Time, Premium Fleet, Customer First)
+4. **Stats Section** - Company statistics (15+ years, 50K+ clients, 100+ vehicles, 24/7 support)
+5. **CTA Section** - Full-width call-to-action with background image
+6. **Values Section** - Four core values with numbered layout (Safety, Comfort, Discretion, Seamless Experience)
+7. **Final CTA** - Contact section with call and learn more buttons
 
 ## Technical Notes
 - Pure HTML and CSS (no JavaScript)
